@@ -46,7 +46,7 @@ The platform handles quiz creation, question generation, student attempts, answe
 - Calculate scores automatically by comparing submitted answers with the correct answers.
 - Persist submitted answers and final scores.
 - Use transactional processing to maintain data consistency.
-
+- We can also export the submissions as pdf
 ## Technology Stack
 
 | Category | Technologies |
